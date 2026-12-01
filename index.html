@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Trucks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="controls">
+        <span>Search Trucks:</span>
+        <input id="search" type="text" placeholder="Search trucks...">
+
+        <span>Sort By:</span>
+        <select id="sorter">
+            <option value="default">Default</option>
+            <option value="rating-descend">Top Rated</option>
+            <option value="alpha-ascend">A-Z</option>
+        </select>
+
+        <span id="favorCount">Favorites: 0</span>
+    </div>
+
+    <p id="truckCount"></p>
+
+    <div id="wrapper">
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
